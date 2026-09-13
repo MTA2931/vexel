@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://p4f88lcl3x8j"]
+
+[ext_resource type="FontFile" uid="uid://cmr6t8nuq26kt" path="res://asset/fonts/PixelOperator8-Bold.ttf" id="1_8uq5u"]
+[ext_resource type="FontFile" uid="uid://co1ahs8sssbia" path="res://asset/fonts/PixelOperator8.ttf" id="2_mxr41"]
+
+[sub_resource type="GDScript" id="GDScript_mxr41"]
+script/source = "extends Control
+
+func _ready():
+	Engine.time_scale = 1.0
+
+func _on_retry_button_pressed() -> void:
+	Engine.time_scale = 1.0
+
+	if GameManager.current_level_path != \"\":
+		get_tree().change_scene_to_file(GameManager.current_level_path)
+
+func _on_main_menu_button_pressed() -> void:
+	Engine.time_scale = 1.0
+	get_tree().change_scene_to_file(\"res://scene/main_menu.tscn\")
+
+
+func _on_retry_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_main_menu_pressed() -> void:
+	pass # Replace with function body.
+"
+
+[node name="GameOver" type="Control" unique_id=927745388]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = SubResource("GDScript_mxr41")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=868898078]
+layout_mode = 0
+offset_left = -7.000001
+offset_top = -11.0
+offset_right = 33.0
+offset_bottom = 29.0
+scale = Vector2(29.26303, 16.737385)
+color = Color(0.2191096, 0.19552156, 0.19243327, 0.74509805)
+
+[node name="Label" type="Label" parent="." unique_id=1078185492]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 208.0
+offset_right = 858.0
+offset_bottom = 270.0
+theme_override_colors/font_color = Color(0.6790145, 2.8637796e-06, 2.8878452e-07, 1)
+theme_override_fonts/font = ExtResource("1_8uq5u")
+theme_override_font_sizes/font_size = 61
+text = "GAME  OVER"
+
+[node name="Retry" type="Button" parent="." unique_id=422090013]
+layout_mode = 0
+offset_left = 515.0
+offset_top = 333.0
+offset_right = 591.0
+offset_bottom = 364.0
+scale = Vector2(1.6800001, 1.6800001)
+theme_override_fonts/font = ExtResource("2_mxr41")
+text = "Retry"
+
+[node name="MainMenu" type="Button" parent="." unique_id=1657741020]
+layout_mode = 0
+offset_left = 471.0
+offset_top = 394.0
+offset_right = 603.0
+offset_bottom = 425.0
+scale = Vector2(1.6800001, 1.6800001)
+theme_override_fonts/font = ExtResource("2_mxr41")
+text = "Main Menu"
+
+[connection signal="pressed" from="Retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="MainMenu" to="." method="_on_main_menu_pressed"]
