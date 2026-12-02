@@ -15,12 +15,12 @@ This repository serves as the official source for VEXEL releases, project update
 Get the latest available version of VEXEL from the official download sources.
 
 <p align="center">
-&#x20; \<a href="[https://mta2931.github.io/vexel-website/](https://mta2931.github.io/vexel-website/)">
-&#x20;<strong>Official Website\</strong>
+&#x20;<a href="[https://mta2931.github.io/vexel-website/](https://mta2931.github.io/vexel-website/)">
+&#x20;<strong>Official Website</strong>
 &#x20;</a>
 &#x20;&nbsp; • &nbsp;
 &#x20;<a href="[https://github.com/MTA2931/vexel/releases/](https://github.com/MTA2931/vexel/releases/)">
-&#x20;<strong>Download Latest Release\</strong>
+&#x20;<strong>Download Latest Release</strong>
 &#x20;</a>
 </p>
 
