@@ -1,6 +1,6 @@
 # VEXEL
 
-<p align="center"><strong>A New Experience. A Better Way.\</strong><br><em>Designed and developed by MTA Pixel Studio.</em></p>
+<p align="center"><strong>A New Experience. A Better Way.</strong><br><em>Designed and developed by MTA Pixel Studio.</em></p>
 
 ---
 
